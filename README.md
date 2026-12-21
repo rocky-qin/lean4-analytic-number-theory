@@ -17,6 +17,3 @@ This repository contains Lean 4 + Mathlib formalizations of elementary and analy
 
 ## Dependencies & Verification
 - Built with **Lean 4** and **Mathlib**.
-- If building inside a Lake project with Mathlib configured, run:
-  ```bash
-  lake build
